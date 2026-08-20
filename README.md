@@ -1,5 +1,5 @@
-# W3 SQL Tutorial
+# Heather SQL Tutorial
 
-Jupyter notebook to complete exercises in the W3 SQL tutorial as part of teaching SQL Server and Microsoft Fabric usage.
+Example data and example Microsoft Access file to complete exercises in the W3 SQL tutorial as part of teaching SQL Server and Microsoft Fabric usage.
 
 https://www.w3schools.com/sql/
